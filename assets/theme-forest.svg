@@ -1,0 +1,321 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+  width="860" height="440" viewBox="0 0 860 440"
+  role="img" aria-label="ironwood-core — Ironwood Sequoia · Test-Forged Sentinel (Lv.99)">
+  <title>ironwood-core — Ironwood Sequoia · Test-Forged Sentinel (Lv.99)</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#04130e" />
+      <stop offset="100%" stop-color="#0b221a" />
+    </linearGradient>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#051b14" />
+      <stop offset="100%" stop-color="#11382a" />
+    </linearGradient>
+    <linearGradient id="soilGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#14261c" />
+      <stop offset="100%" stop-color="#040c08" />
+    </linearGradient>
+    <linearGradient id="trunkGrad" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#3f2e21" />
+      <stop offset="100%" stop-color="#6ee7b7" />
+    </linearGradient>
+    <radialGradient id="canopyGlow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="domeClip">
+      <rect x="18" y="18" width="424" height="404" rx="16" />
+    </clipPath>
+    <clipPath id="spectrumClip">
+      <rect x="474" y="274" width="350" height="4" rx="2" />
+    </clipPath>
+    <style>
+      .biome-root {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+      }
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+      .tree-canopy {
+        transform-origin: 230px 304px;
+        animation: canopySway 7.2s ease-in-out infinite;
+      }
+      .upper-fronds {
+        transform-origin: 230px 210px;
+        animation: frondSway 5.4s ease-in-out infinite;
+      }
+      .firefly {
+        animation: floatGlow 4.8s ease-in-out infinite;
+      }
+      .star-twinkle {
+        animation: twinkle 3.6s ease-in-out infinite;
+      }
+      .root-node {
+        animation: rootPulse 3.2s ease-in-out infinite;
+      }
+      .halo-pulse {
+        animation: haloPulse 4.5s ease-in-out infinite;
+      }
+      .stat-bar {
+        animation: barShimmer 3.8s ease-in-out infinite;
+      }
+      @keyframes canopySway {
+        0%, 100% { transform: rotate(-1.25deg); }
+        50% { transform: rotate(1.25deg); }
+      }
+      @keyframes frondSway {
+        0%, 100% { transform: rotate(0.9deg); }
+        50% { transform: rotate(-1.1deg); }
+      }
+      @keyframes floatGlow {
+        0%, 100% { transform: translate(0px, 0px); opacity: 0.28; }
+        50% { transform: translate(3px, -13px); opacity: 0.95; }
+      }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.22; }
+        50% { opacity: 0.92; }
+      }
+      @keyframes rootPulse {
+        0%, 100% { opacity: 0.35; }
+        50% { opacity: 0.96; }
+      }
+      @keyframes haloPulse {
+        0%, 100% { opacity: 0.55; }
+        50% { opacity: 0.95; }
+      }
+      @keyframes barShimmer {
+        0%, 100% { opacity: 0.88; }
+        50% { opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .tree-canopy, .upper-fronds, .firefly, .star-twinkle,
+        .root-node, .halo-pulse, .stat-bar {
+          animation: none;
+        }
+      }
+    </style>
+  </defs>
+
+  <g class="biome-root">
+    <!-- Outer Dark-Glass Frame -->
+    <rect x="1" y="1" width="858" height="438" rx="20" fill="url(#bgGrad)"
+      stroke="#34d399" stroke-opacity="0.28" stroke-width="1.2" />
+
+    <!-- Left Chamber: Living Botanical Terrarium -->
+    <g clip-path="url(#domeClip)">
+      <rect x="18" y="18" width="424" height="404" rx="16" fill="url(#skyGrad)" />
+      <circle cx="230" cy="195" r="155" fill="url(#canopyGlow)" />
+
+      <!-- Celestial Sky & Stars -->
+      <circle cx="37.8" cy="231.9" r="0.90" fill="#f8fafc" class="star-twinkle" style="animation-delay:0.00s" />
+      <circle cx="80.5" cy="192.0" r="0.83" fill="#f8fafc" class="star-twinkle" style="animation-delay:0.29s" />
+      <circle cx="393.3" cy="177.8" r="1.89" fill="#f8fafc" class="star-twinkle" style="animation-delay:0.58s" />
+      <circle cx="227.4" cy="99.3" r="1.12" fill="#f8fafc" class="star-twinkle" style="animation-delay:0.87s" />
+      <circle cx="320.2" cy="230.0" r="1.34" fill="#f8fafc" class="star-twinkle" style="animation-delay:1.16s" />
+      <circle cx="241.0" cy="219.2" r="1.60" fill="#f8fafc" class="star-twinkle" style="animation-delay:1.45s" />
+      <circle cx="246.9" cy="244.7" r="1.57" fill="#f8fafc" class="star-twinkle" style="animation-delay:1.74s" />
+      <circle cx="124.5" cy="141.9" r="1.46" fill="#f8fafc" class="star-twinkle" style="animation-delay:2.03s" />
+      <circle cx="224.0" cy="238.3" r="0.90" fill="#f8fafc" class="star-twinkle" style="animation-delay:2.32s" />
+      <circle cx="197.5" cy="231.6" r="0.96" fill="#f8fafc" class="star-twinkle" style="animation-delay:2.61s" />
+      <circle cx="37.9" cy="207.6" r="1.83" fill="#f8fafc" class="star-twinkle" style="animation-delay:2.90s" />
+      <circle cx="117.1" cy="135.6" r="1.77" fill="#f8fafc" class="star-twinkle" style="animation-delay:3.19s" />
+      <circle cx="75.3" cy="152.4" r="1.30" fill="#f8fafc" class="star-twinkle" style="animation-delay:3.48s" />
+      <circle cx="394.3" cy="147.5" r="1.58" fill="#f8fafc" class="star-twinkle" style="animation-delay:0.17s" />
+      <circle cx="364" cy="102" r="32" fill="#facc15" fill-opacity="0.14" class="halo-pulse" />
+      <circle cx="364" cy="102" r="21" fill="none" stroke="#fde047" stroke-width="1.2" stroke-opacity="0.38" stroke-dasharray="4 4" />
+      <circle cx="364" cy="102" r="13" fill="#fef08a" fill-opacity="0.92" />
+      <path d="M 18 304 Q 96 266 178 286 T 346 274 T 442 298 L 442 308 L 18 308 Z" fill="#14261c" fill-opacity="0.45" />
+
+      <!-- Subterranean Soil Strata -->
+      <path d="M 18 306 Q 128 296 230 303 T 442 306 L 442 422 L 18 422 Z"
+        fill="url(#soilGrad)" />
+      <path d="M 18 306 Q 128 296 230 303 T 442 306" fill="none"
+        stroke="#34d399" stroke-opacity="0.45" stroke-width="1.3" />
+
+      <!-- Bioluminescent Mycelial Root Network (Test Symbiosis) -->
+      <path d="M 230 305 Q 267.8 321.9 314.8 337.4" fill="none" stroke="#4ade80" stroke-width="1.85" stroke-linecap="round" stroke-opacity="0.82" />
+      <path d="M 267.8 321.9 Q 314.8 331.9 330.3 349.9" fill="none" stroke="#34d399" stroke-width="0.9" stroke-linecap="round" stroke-opacity="0.57" />
+      <path d="M 230 305 Q 250.7 326.1 288.0 345.6" fill="none" stroke="#4ade80" stroke-width="2.00" stroke-linecap="round" stroke-opacity="0.82" />
+      <path d="M 250.7 326.1 Q 288.0 336.1 267.7 356.0" fill="none" stroke="#34d399" stroke-width="0.9" stroke-linecap="round" stroke-opacity="0.57" />
+      <path d="M 230 305 Q 257.8 328.7 267.5 350.5" fill="none" stroke="#4ade80" stroke-width="2.15" stroke-linecap="round" stroke-opacity="0.82" />
+      <path d="M 257.8 328.7 Q 267.5 338.7 285.5 364.2" fill="none" stroke="#34d399" stroke-width="0.9" stroke-linecap="round" stroke-opacity="0.57" />
+      <path d="M 230 305 Q 245.6 332.8 259.3 358.4" fill="none" stroke="#4ade80" stroke-width="2.30" stroke-linecap="round" stroke-opacity="0.82" />
+      <path d="M 245.6 332.8 Q 259.3 342.8 275.1 368.8" fill="none" stroke="#34d399" stroke-width="0.9" stroke-linecap="round" stroke-opacity="0.57" />
+      <path d="M 230 305 Q 232.0 341.9 249.9 376.0" fill="none" stroke="#4ade80" stroke-width="2.45" stroke-linecap="round" stroke-opacity="0.82" />
+      <path d="M 232.0 341.9 Q 249.9 351.9 271.4 384.0" fill="none" stroke="#34d399" stroke-width="0.9" stroke-linecap="round" stroke-opacity="0.57" />
+      <path d="M 230 305 Q 225.9 338.9 230.0 370.2" fill="none" stroke="#4ade80" stroke-width="2.60" stroke-linecap="round" stroke-opacity="0.82" />
+      <path d="M 225.9 338.9 Q 230.0 348.9 216.9 376.3" fill="none" stroke="#34d399" stroke-width="0.9" stroke-linecap="round" stroke-opacity="0.57" />
+      <path d="M 230 305 Q 225.6 335.9 214.7 364.5" fill="none" stroke="#4ade80" stroke-width="2.45" stroke-linecap="round" stroke-opacity="0.82" />
+      <path d="M 225.6 335.9 Q 214.7 345.9 227.1 376.1" fill="none" stroke="#34d399" stroke-width="0.9" stroke-linecap="round" stroke-opacity="0.57" />
+      <path d="M 230 305 Q 229.9 329.6 205.0 352.4" fill="none" stroke="#4ade80" stroke-width="2.30" stroke-linecap="round" stroke-opacity="0.82" />
+      <path d="M 229.9 329.6 Q 205.0 339.6 185.2 362.5" fill="none" stroke="#34d399" stroke-width="0.9" stroke-linecap="round" stroke-opacity="0.57" />
+      <path d="M 230 305 Q 224.1 333.0 185.7 358.8" fill="none" stroke="#4ade80" stroke-width="2.15" stroke-linecap="round" stroke-opacity="0.82" />
+      <path d="M 224.1 333.0 Q 185.7 343.0 193.2 369.4" fill="none" stroke="#34d399" stroke-width="0.9" stroke-linecap="round" stroke-opacity="0.57" />
+      <path d="M 230 305 Q 220.1 324.1 169.4 341.7" fill="none" stroke="#4ade80" stroke-width="2.00" stroke-linecap="round" stroke-opacity="0.82" />
+      <path d="M 220.1 324.1 Q 169.4 334.1 181.4 355.0" fill="none" stroke="#34d399" stroke-width="0.9" stroke-linecap="round" stroke-opacity="0.57" />
+      <path d="M 230 305 Q 194.7 316.2 170.6 326.6" fill="none" stroke="#4ade80" stroke-width="1.85" stroke-linecap="round" stroke-opacity="0.82" />
+      <path d="M 194.7 316.2 Q 170.6 326.2 174.4 336.6" fill="none" stroke="#34d399" stroke-width="0.9" stroke-linecap="round" stroke-opacity="0.57" />
+      <circle cx="314.8" cy="337.4" r="2.9" fill="#4ade80" class="root-node" style="animation-delay:0.00s" />
+      <circle cx="288.0" cy="345.6" r="2.9" fill="#4ade80" class="root-node" style="animation-delay:0.37s" />
+      <circle cx="267.5" cy="350.5" r="2.9" fill="#4ade80" class="root-node" style="animation-delay:0.74s" />
+      <circle cx="259.3" cy="358.4" r="2.9" fill="#4ade80" class="root-node" style="animation-delay:1.11s" />
+      <circle cx="249.9" cy="376.0" r="2.9" fill="#4ade80" class="root-node" style="animation-delay:1.48s" />
+      <circle cx="230.0" cy="370.2" r="2.9" fill="#4ade80" class="root-node" style="animation-delay:1.85s" />
+      <circle cx="214.7" cy="364.5" r="2.9" fill="#4ade80" class="root-node" style="animation-delay:2.22s" />
+      <circle cx="205.0" cy="352.4" r="2.9" fill="#4ade80" class="root-node" style="animation-delay:2.59s" />
+      <circle cx="185.7" cy="358.8" r="2.9" fill="#4ade80" class="root-node" style="animation-delay:2.96s" />
+      <circle cx="169.4" cy="341.7" r="2.9" fill="#4ade80" class="root-node" style="animation-delay:0.13s" />
+      <circle cx="170.6" cy="326.6" r="2.9" fill="#4ade80" class="root-node" style="animation-delay:0.50s" />
+
+      <!-- Procedural Recursive Botanical Canopy -->
+      <g class="tree-canopy">
+        <path d="M 230.0 304.0 Q 221.5 271.5 225.8 238.1" fill="none" stroke="url(#trunkGrad)" stroke-width="8.20" stroke-linecap="round" /><path d="M 225.8 238.1 Q 207.2 220.7 201.9 195.8" fill="none" stroke="url(#trunkGrad)" stroke-width="5.49" stroke-linecap="round" /><path d="M 201.9 195.8 Q 185.0 189.6 172.6 176.5" fill="none" stroke="url(#trunkGrad)" stroke-width="3.68" stroke-linecap="round" /><path d="M 201.9 195.8 Q 206.5 176.8 200.0 158.3" fill="none" stroke="url(#trunkGrad)" stroke-width="3.68" stroke-linecap="round" /><path d="M 225.8 238.1 Q 244.1 220.3 250.4 195.4" fill="none" stroke="url(#trunkGrad)" stroke-width="5.49" stroke-linecap="round" /><path d="M 250.4 195.4 Q 246.4 177.1 248.9 158.6" fill="none" stroke="url(#trunkGrad)" stroke-width="3.68" stroke-linecap="round" /><path d="M 250.4 195.4 Q 263.4 181.5 281.8 176.2" fill="none" stroke="url(#trunkGrad)" stroke-width="3.68" stroke-linecap="round" /><path d="M 250.4 195.4 Q 263.0 183.1 268.4 166.3" fill="none" stroke="url(#trunkGrad)" stroke-width="3.30" stroke-linecap="round" />
+        <g class="upper-fronds">
+          <path d="M 172.6 176.5 Q 158.4 178.3 146.4 170.7" fill="none" stroke="url(#trunkGrad)" stroke-width="2.47" stroke-linecap="round" /><path d="M 146.4 170.7 Q 137.2 176.2 126.7 177.5" fill="none" stroke="url(#trunkGrad)" stroke-width="1.65" stroke-linecap="round" /><path d="M 146.4 170.7 Q 137.6 164.8 129.6 157.9" fill="none" stroke="url(#trunkGrad)" stroke-width="1.65" stroke-linecap="round" /><path d="M 172.6 176.5 Q 166.7 164.8 158.6 154.4" fill="none" stroke="url(#trunkGrad)" stroke-width="2.47" stroke-linecap="round" /><path d="M 158.6 154.4 Q 151.4 146.4 140.8 144.0" fill="none" stroke="url(#trunkGrad)" stroke-width="1.65" stroke-linecap="round" /><path d="M 158.6 154.4 Q 156.1 144.9 155.4 135.1" fill="none" stroke="url(#trunkGrad)" stroke-width="1.65" stroke-linecap="round" /><path d="M 200.0 158.3 Q 197.0 143.4 185.6 133.4" fill="none" stroke="url(#trunkGrad)" stroke-width="2.47" stroke-linecap="round" /><path d="M 185.6 133.4 Q 175.6 129.1 168.1 121.3" fill="none" stroke="url(#trunkGrad)" stroke-width="1.65" stroke-linecap="round" /><path d="M 185.6 133.4 Q 181.4 122.5 184.0 111.2" fill="none" stroke="url(#trunkGrad)" stroke-width="1.65" stroke-linecap="round" /><path d="M 200.0 158.3 Q 206.2 145.3 215.2 134.1" fill="none" stroke="url(#trunkGrad)" stroke-width="2.47" stroke-linecap="round" /><path d="M 215.2 134.1 Q 218.2 123.2 216.2 112.1" fill="none" stroke="url(#trunkGrad)" stroke-width="1.65" stroke-linecap="round" /><path d="M 215.2 134.1 Q 224.8 129.5 233.5 123.5" fill="none" stroke="url(#trunkGrad)" stroke-width="1.65" stroke-linecap="round" /><path d="M 248.9 158.6 Q 245.5 144.5 235.4 133.9" fill="none" stroke="url(#trunkGrad)" stroke-width="2.47" stroke-linecap="round" /><path d="M 235.4 133.9 Q 224.7 130.9 217.2 122.7" fill="none" stroke="url(#trunkGrad)" stroke-width="1.65" stroke-linecap="round" /><path d="M 235.4 133.9 Q 232.2 123.2 235.1 112.4" fill="none" stroke="url(#trunkGrad)" stroke-width="1.65" stroke-linecap="round" /><path d="M 248.9 158.6 Q 253.2 145.5 258.1 132.7" fill="none" stroke="url(#trunkGrad)" stroke-width="2.47" stroke-linecap="round" /><path d="M 258.1 132.7 Q 255.0 123.0 256.7 113.0" fill="none" stroke="url(#trunkGrad)" stroke-width="1.65" stroke-linecap="round" /><path d="M 258.1 132.7 Q 266.1 126.3 272.2 118.0" fill="none" stroke="url(#trunkGrad)" stroke-width="1.65" stroke-linecap="round" /><path d="M 281.8 176.2 Q 290.7 165.3 294.3 151.7" fill="none" stroke="url(#trunkGrad)" stroke-width="2.47" stroke-linecap="round" /><path d="M 294.3 151.7 Q 291.3 141.0 293.1 130.1" fill="none" stroke="url(#trunkGrad)" stroke-width="1.65" stroke-linecap="round" /><path d="M 294.3 151.7 Q 301.0 143.5 310.9 139.7" fill="none" stroke="url(#trunkGrad)" stroke-width="1.65" stroke-linecap="round" /><path d="M 281.8 176.2 Q 295.9 176.2 309.7 172.6" fill="none" stroke="url(#trunkGrad)" stroke-width="2.47" stroke-linecap="round" /><path d="M 309.7 172.6 Q 316.2 163.4 326.9 159.5" fill="none" stroke="url(#trunkGrad)" stroke-width="1.65" stroke-linecap="round" /><path d="M 309.7 172.6 Q 319.8 175.6 328.8 181.2" fill="none" stroke="url(#trunkGrad)" stroke-width="1.65" stroke-linecap="round" /><path d="M 268.4 166.3 Q 266.0 153.0 270.8 140.4" fill="none" stroke="url(#trunkGrad)" stroke-width="2.21" stroke-linecap="round" /><path d="M 270.8 140.4 Q 264.9 132.6 263.2 123.0" fill="none" stroke="url(#trunkGrad)" stroke-width="1.48" stroke-linecap="round" /><path d="M 270.8 140.4 Q 276.9 133.3 279.7 124.3" fill="none" stroke="url(#trunkGrad)" stroke-width="1.48" stroke-linecap="round" /><path d="M 268.4 166.3 Q 280.1 161.8 290.7 155.2" fill="none" stroke="url(#trunkGrad)" stroke-width="2.21" stroke-linecap="round" /><path d="M 290.7 155.2 Q 296.2 148.1 300.9 140.4" fill="none" stroke="url(#trunkGrad)" stroke-width="1.48" stroke-linecap="round" /><path d="M 290.7 155.2 Q 300.5 152.9 310.1 155.4" fill="none" stroke="url(#trunkGrad)" stroke-width="1.48" stroke-linecap="round" />
+          <circle cx="146.4" cy="170.7" r="5.6" fill="#fdba74" fill-opacity="0.18" /><path d="M 146.4 170.7 Q 144.4 173.0 140.5 169.4 Q 145.6 167.7 146.4 170.7 Z" fill="#fb923c" fill-opacity="0.88" /><circle cx="140.5" cy="169.4" r="1.5" fill="#ffffff" fill-opacity="0.82" /><circle cx="126.7" cy="177.5" r="10.2" fill="#fdba74" fill-opacity="0.18" /><path d="M 126.7 177.5 Q 125.9 183.1 116.3 181.1 Q 122.6 173.6 126.7 177.5 Z" fill="#fb923c" fill-opacity="0.88" /><circle cx="129.6" cy="157.9" r="10.5" fill="#fdba74" fill-opacity="0.18" /><path d="M 129.6 157.9 Q 124.4 160.5 120.6 151.1 Q 130.6 152.2 129.6 157.9 Z" fill="#fb923c" fill-opacity="0.88" /><circle cx="158.6" cy="154.4" r="6.6" fill="#fdba74" fill-opacity="0.18" /><path d="M 158.6 154.4 Q 155.0 154.7 154.8 148.4 Q 160.5 151.2 158.6 154.4 Z" fill="#fb923c" fill-opacity="0.88" /><circle cx="154.8" cy="148.4" r="1.5" fill="#ffffff" fill-opacity="0.82" /><circle cx="140.8" cy="144.0" r="9.9" fill="#fdba74" fill-opacity="0.18" /><path d="M 140.8 144.0 Q 136.2 147.0 131.7 138.7 Q 141.1 138.5 140.8 144.0 Z" fill="#fb923c" fill-opacity="0.88" /><circle cx="155.4" cy="135.1" r="10.7" fill="#fdba74" fill-opacity="0.18" /><path d="M 155.4 135.1 Q 149.7 133.4 153.4 123.8 Q 160.1 131.6 155.4 135.1 Z" fill="#fb923c" fill-opacity="0.88" /><circle cx="185.6" cy="133.4" r="5.8" fill="#fdba74" fill-opacity="0.18" /><path d="M 185.6 133.4 Q 182.4 133.5 182.5 127.9 Q 187.4 130.7 185.6 133.4 Z" fill="#fb923c" fill-opacity="0.88" /><circle cx="182.5" cy="127.9" r="1.5" fill="#ffffff" fill-opacity="0.82" /><circle cx="168.1" cy="121.3" r="10.5" fill="#fdba74" fill-opacity="0.18" /><path d="M 168.1 121.3 Q 163.0 124.0 158.9 114.8 Q 168.9 115.5 168.1 121.3 Z" fill="#fb923c" fill-opacity="0.88" /><circle cx="184.0" cy="111.2" r="9.1" fill="#7dd3fc" fill-opacity="0.18" /><path d="M 184.0 111.2 Q 179.4 109.2 183.3 101.4 Q 188.4 108.6 184.0 111.2 Z" fill="#38bdf8" fill-opacity="0.88" /><circle cx="215.2" cy="134.1" r="7.5" fill="#86efac" fill-opacity="0.18" /><path d="M 215.2 134.1 Q 213.0 130.5 219.5 127.2 Q 219.3 134.4 215.2 134.1 Z" fill="#4ade80" fill-opacity="0.88" /><circle cx="219.5" cy="127.2" r="1.5" fill="#ffffff" fill-opacity="0.82" /><circle cx="216.2" cy="112.1" r="9.7" fill="#fdba74" fill-opacity="0.18" /><path d="M 216.2 112.1 Q 211.5 109.5 216.7 101.7 Q 221.1 109.9 216.2 112.1 Z" fill="#fb923c" fill-opacity="0.88" /><circle cx="233.5" cy="123.5" r="9.7" fill="#fdba74" fill-opacity="0.18" /><path d="M 233.5 123.5 Q 233.3 118.1 242.6 118.3 Q 238.1 126.4 233.5 123.5 Z" fill="#fb923c" fill-opacity="0.88" /><circle cx="235.4" cy="133.9" r="6.4" fill="#fdba74" fill-opacity="0.18" /><path d="M 235.4 133.9 Q 231.9 134.1 232.1 127.9 Q 237.5 131.0 235.4 133.9 Z" fill="#fb923c" fill-opacity="0.88" /><circle cx="232.1" cy="127.9" r="1.5" fill="#ffffff" fill-opacity="0.82" /><circle cx="217.2" cy="122.7" r="9.2" fill="#fdba74" fill-opacity="0.18" /><path d="M 217.2 122.7 Q 212.9 125.3 208.9 117.5 Q 217.6 117.6 217.2 122.7 Z" fill="#fb923c" fill-opacity="0.88" /><circle cx="235.1" cy="112.4" r="7.7" fill="#fdba74" fill-opacity="0.18" /><path d="M 235.1 112.4 Q 231.2 110.6 234.9 104.2 Q 238.9 110.4 235.1 112.4 Z" fill="#fb923c" fill-opacity="0.88" /><circle cx="258.1" cy="132.7" r="6.3" fill="#fdba74" fill-opacity="0.18" /><path d="M 258.1 132.7 Q 255.7 130.1 260.3 126.3 Q 261.5 132.2 258.1 132.7 Z" fill="#fb923c" fill-opacity="0.88" /><circle cx="260.3" cy="126.3" r="1.5" fill="#ffffff" fill-opacity="0.82" /><circle cx="256.7" cy="113.0" r="8.4" fill="#fdba74" fill-opacity="0.18" /><path d="M 256.7 113.0 Q 252.4 111.2 256.0 104.0 Q 260.7 110.6 256.7 113.0 Z" fill="#fb923c" fill-opacity="0.88" /><circle cx="272.2" cy="118.0" r="7.3" fill="#7dd3fc" fill-opacity="0.18" /><path d="M 272.2 118.0 Q 270.8 114.2 277.6 112.4 Q 276.0 119.2 272.2 118.0 Z" fill="#38bdf8" fill-opacity="0.88" /><circle cx="294.3" cy="151.7" r="5.9" fill="#7dd3fc" fill-opacity="0.18" /><path d="M 294.3 151.7 Q 292.4 149.0 297.2 146.0 Q 297.6 151.7 294.3 151.7 Z" fill="#38bdf8" fill-opacity="0.88" /><circle cx="297.2" cy="146.0" r="1.5" fill="#ffffff" fill-opacity="0.82" /><circle cx="293.1" cy="130.1" r="8.9" fill="#f1f5f9" fill-opacity="0.18" /><path d="M 293.1 130.1 Q 288.6 128.1 292.5 120.6 Q 297.4 127.6 293.1 130.1 Z" fill="#cbd5e1" fill-opacity="0.88" /><circle cx="310.9" cy="139.7" r="8.8" fill="#fdba74" fill-opacity="0.18" /><path d="M 310.9 139.7 Q 310.1 134.9 318.6 134.2 Q 315.2 142.0 310.9 139.7 Z" fill="#fb923c" fill-opacity="0.88" /><circle cx="309.7" cy="172.6" r="7.8" fill="#fdba74" fill-opacity="0.18" /><path d="M 309.7 172.6 Q 311.1 168.6 317.9 171.6 Q 312.1 176.2 309.7 172.6 Z" fill="#fb923c" fill-opacity="0.88" /><circle cx="317.9" cy="171.6" r="1.5" fill="#ffffff" fill-opacity="0.82" /><circle cx="326.9" cy="159.5" r="10.0" fill="#fdba74" fill-opacity="0.18" /><path d="M 326.9 159.5 Q 325.9 154.1 335.5 153.0 Q 331.9 161.9 326.9 159.5 Z" fill="#fb923c" fill-opacity="0.88" /><circle cx="328.8" cy="181.2" r="8.9" fill="#fdba74" fill-opacity="0.18" /><path d="M 328.8 181.2 Q 332.6 178.1 337.4 185.1 Q 329.0 186.1 328.8 181.2 Z" fill="#fb923c" fill-opacity="0.88" /><circle cx="270.8" cy="140.4" r="7.2" fill="#fdba74" fill-opacity="0.18" /><path d="M 270.8 140.4 Q 267.4 138.3 271.5 132.7 Q 274.5 139.0 270.8 140.4 Z" fill="#fb923c" fill-opacity="0.88" /><circle cx="271.5" cy="132.7" r="1.5" fill="#ffffff" fill-opacity="0.82" /><circle cx="263.2" cy="123.0" r="10.9" fill="#fdba74" fill-opacity="0.18" /><path d="M 263.2 123.0 Q 257.2 122.6 258.6 112.3 Q 267.1 118.4 263.2 123.0 Z" fill="#fb923c" fill-opacity="0.88" /><circle cx="279.7" cy="124.3" r="9.6" fill="#fdba74" fill-opacity="0.18" /><path d="M 279.7 124.3 Q 276.7 119.8 284.7 115.2 Q 285.1 124.5 279.7 124.3 Z" fill="#fb923c" fill-opacity="0.88" /><circle cx="290.7" cy="155.2" r="5.8" fill="#7dd3fc" fill-opacity="0.18" /><path d="M 290.7 155.2 Q 290.8 152.0 296.4 152.4 Q 293.3 157.1 290.7 155.2 Z" fill="#38bdf8" fill-opacity="0.88" /><circle cx="296.4" cy="152.4" r="1.5" fill="#ffffff" fill-opacity="0.82" /><circle cx="300.9" cy="140.4" r="7.9" fill="#7dd3fc" fill-opacity="0.18" /><path d="M 300.9 140.4 Q 298.8 136.5 305.7 133.4 Q 305.2 141.0 300.9 140.4 Z" fill="#38bdf8" fill-opacity="0.88" /><circle cx="310.1" cy="155.4" r="10.3" fill="#f1f5f9" fill-opacity="0.18" /><path d="M 310.1 155.4 Q 312.8 150.3 321.2 155.5 Q 312.7 160.6 310.1 155.4 Z" fill="#cbd5e1" fill-opacity="0.88" />
+        </g>
+      </g>
+
+      <!-- Drifting Bioluminescent Fireflies -->
+      <circle cx="184.5" cy="152.8" r="2.27" fill="#fdba74" class="firefly" style="animation-delay:0.00s;animation-duration:4.20s" />
+      <circle cx="361.7" cy="172.1" r="1.96" fill="#fdba74" class="firefly" style="animation-delay:0.43s;animation-duration:5.05s" />
+      <circle cx="132.5" cy="113.9" r="2.38" fill="#fdba74" class="firefly" style="animation-delay:0.86s;animation-duration:5.90s" />
+      <circle cx="75.5" cy="170.3" r="1.87" fill="#fdba74" class="firefly" style="animation-delay:1.29s;animation-duration:6.75s" />
+      <circle cx="168.1" cy="172.4" r="2.29" fill="#fdba74" class="firefly" style="animation-delay:1.72s;animation-duration:4.20s" />
+      <circle cx="295.9" cy="131.9" r="1.78" fill="#fdba74" class="firefly" style="animation-delay:2.15s;animation-duration:5.05s" />
+      <circle cx="121.6" cy="282.9" r="2.53" fill="#fdba74" class="firefly" style="animation-delay:2.58s;animation-duration:5.90s" />
+      <circle cx="122.9" cy="184.5" r="2.19" fill="#fdba74" class="firefly" style="animation-delay:3.01s;animation-duration:6.75s" />
+      <circle cx="157.3" cy="150.4" r="1.55" fill="#7dd3fc" class="firefly" style="animation-delay:3.44s;animation-duration:4.20s" />
+      <circle cx="101.3" cy="197.9" r="2.26" fill="#86efac" class="firefly" style="animation-delay:3.87s;animation-duration:5.05s" />
+      <circle cx="245.5" cy="197.0" r="2.25" fill="#fdba74" class="firefly" style="animation-delay:4.30s;animation-duration:5.90s" />
+      <circle cx="304.3" cy="99.6" r="2.36" fill="#fdba74" class="firefly" style="animation-delay:0.23s;animation-duration:6.75s" />
+      <circle cx="70.1" cy="170.1" r="1.90" fill="#fdba74" class="firefly" style="animation-delay:0.66s;animation-duration:4.20s" />
+      <circle cx="355.0" cy="193.8" r="2.48" fill="#fdba74" class="firefly" style="animation-delay:1.09s;animation-duration:5.05s" />
+    </g>
+
+    <!-- Terrarium Glass Rim & HUD Overlays -->
+    <rect x="18" y="18" width="424" height="404" rx="16" fill="none"
+      stroke="#34d399" stroke-opacity="0.24" stroke-width="1.1" />
+
+    <rect x="30" y="30" width="174" height="22" rx="11" fill="#050814"
+      fill-opacity="0.62" stroke="#34d399" stroke-opacity="0.32" />
+    <circle cx="43" cy="41" r="3.5" fill="#34d399" class="halo-pulse" />
+    <text x="53" y="44.5" fill="#e2e8f0" font-size="9.5"
+      font-weight="700" letter-spacing="0.7">SKY · SOLAR CANOPY</text>
+
+    <rect x="330" y="30" width="100" height="22" rx="11" fill="#050814"
+      fill-opacity="0.62" stroke="#ffffff" stroke-opacity="0.14" />
+    <text x="380" y="44.5" text-anchor="middle" fill="#86efac"
+      class="mono" font-size="9.5" font-weight="600">DNA #6e0ec4</text>
+
+    <rect x="30" y="388" width="400" height="23" rx="8" fill="#050814"
+      fill-opacity="0.70" stroke="#ffffff" stroke-opacity="0.12" />
+    <text x="230" y="403" text-anchor="middle" fill="#cbd5e1"
+      class="mono" font-size="9.6" font-weight="600">6,350 LOC  ·  43 FILES  ·  TESTS 76%  ·  2 DEPS</text>
+
+    <!-- Right Chamber: RPG Codebase Soul Card -->
+    <rect x="456" y="18" width="386" height="404" rx="16" fill="#071913"
+      fill-opacity="0.86" stroke="#34d399"
+      stroke-opacity="0.22" stroke-width="1.1" />
+
+    <text x="474" y="46" fill="#86efac" font-size="9.5"
+      font-weight="700" letter-spacing="1.4">REPOBIOME // SOUL CARD</text>
+    <rect x="704" y="32" width="120" height="22" rx="11" fill="#34d399"
+      fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.45" />
+    <text x="764" y="46.5" text-anchor="middle" fill="#34d399"
+      class="mono" font-size="10"
+      font-weight="700">LV.99 · MYTHIC</text>
+
+    <text x="474" y="74" fill="#f0fdf4"
+      font-size="21" font-weight="800">ironwood-core</text>
+    <text x="474" y="94" fill="#34d399"
+      font-size="12" font-weight="600">✦ Ironwood Sequoia · Test-Forged Sentinel</text>
+
+    <line x1="474" y1="106" x2="824" y2="106" stroke="#ffffff" stroke-opacity="0.09" />
+
+    <!-- 5 RPG Soul Attributes -->
+    <text x="474" y="127" fill="#cbd5e1" font-size="11.5" font-weight="500">Vitality</text>
+    <rect x="556" y="119" width="230" height="8" rx="4" fill="#ffffff" fill-opacity="0.08" />
+    <rect x="556" y="119" width="230.0" height="8" rx="4" fill="#38bdf8" class="stat-bar" />
+    <text x="824" y="127" text-anchor="end" fill="#f0fdf4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">99</text><text x="474" y="148" fill="#cbd5e1" font-size="11.5" font-weight="500">Symbiosis</text>
+    <rect x="556" y="140" width="230" height="8" rx="4" fill="#ffffff" fill-opacity="0.08" />
+    <rect x="556" y="140" width="220.7" height="8" rx="4" fill="#34d399" class="stat-bar" />
+    <text x="824" y="148" text-anchor="end" fill="#f0fdf4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">95</text><text x="474" y="169" fill="#cbd5e1" font-size="11.5" font-weight="500">Purity</text>
+    <rect x="556" y="161" width="230" height="8" rx="4" fill="#ffffff" fill-opacity="0.08" />
+    <rect x="556" y="161" width="169.6" height="8" rx="4" fill="#a78bfa" class="stat-bar" />
+    <text x="824" y="169" text-anchor="end" fill="#f0fdf4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">73</text><text x="474" y="190" fill="#cbd5e1" font-size="11.5" font-weight="500">Arcana</text>
+    <rect x="556" y="182" width="230" height="8" rx="4" fill="#ffffff" fill-opacity="0.08" />
+    <rect x="556" y="182" width="225.4" height="8" rx="4" fill="#f472b6" class="stat-bar" />
+    <text x="824" y="190" text-anchor="end" fill="#f0fdf4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">97</text><text x="474" y="211" fill="#cbd5e1" font-size="11.5" font-weight="500">Resilience</text>
+    <rect x="556" y="203" width="230" height="8" rx="4" fill="#ffffff" fill-opacity="0.08" />
+    <rect x="556" y="203" width="230.0" height="8" rx="4" fill="#fbbf24" class="stat-bar" />
+    <text x="824" y="211" text-anchor="end" fill="#f0fdf4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">99</text>
+
+    <line x1="474" y1="224" x2="824" y2="224" stroke="#ffffff" stroke-opacity="0.09" />
+
+    <!-- Dominant Flora (Language Breakdown) -->
+    <text x="474" y="239" fill="#86efac" font-size="9.2"
+      font-weight="700" letter-spacing="1.0">DOMINANT FLORA</text>
+    <text x="824" y="239" text-anchor="end" fill="#86efac"
+      class="mono" font-size="9.2" font-weight="600">382 COMMITS · 7 SOULS</text>
+
+    <rect x="474.0" y="247" width="66.4" height="20" rx="10" fill="#ffffff" fill-opacity="0.06" stroke="#fb923c" stroke-opacity="0.38" />
+    <circle cx="484.0" cy="257" r="3.5" fill="#fb923c" />
+    <text x="492.0" y="260.5" fill="#e2e8f0" font-size="9.8" font-weight="600">Rust 73%</text><rect x="546.4" y="247" width="78.0" height="20" rx="10" fill="#ffffff" fill-opacity="0.06" stroke="#38bdf8" stroke-opacity="0.38" />
+    <circle cx="556.4" cy="257" r="3.5" fill="#38bdf8" />
+    <text x="564.4" y="260.5" fill="#e2e8f0" font-size="9.8" font-weight="600">Python 15%</text><rect x="630.4" y="247" width="66.4" height="20" rx="10" fill="#ffffff" fill-opacity="0.06" stroke="#4ade80" stroke-opacity="0.38" />
+    <circle cx="640.4" cy="257" r="3.5" fill="#4ade80" />
+    <text x="648.4" y="260.5" fill="#e2e8f0" font-size="9.8" font-weight="600">Shell 3%</text><rect x="702.8" y="247" width="83.8" height="20" rx="10" fill="#ffffff" fill-opacity="0.06" stroke="#cbd5e1" stroke-opacity="0.38" />
+    <circle cx="712.8" cy="257" r="3.5" fill="#cbd5e1" />
+    <text x="720.8" y="260.5" fill="#e2e8f0" font-size="9.8" font-weight="600">Markdown 9%</text>
+    <g clip-path="url(#spectrumClip)">
+      <rect x="474" y="274" width="350" height="4" fill="#ffffff" fill-opacity="0.07" />
+      <rect x="474.0" y="274" width="254.6" height="4" fill="#fb923c" /><rect x="728.6" y="274" width="54.0" height="4" fill="#38bdf8" /><rect x="782.7" y="274" width="11.6" height="4" fill="#4ade80" /><rect x="794.2" y="274" width="29.8" height="4" fill="#cbd5e1" />
+    </g>
+
+    <!-- 24h Circadian Commit Waveform & 30d Momentum Sparkline -->
+    <text x="474" y="299" fill="#86efac" font-size="9.2"
+      font-weight="700" letter-spacing="0.9">24H CIRCADIAN RHYTHM</text>
+    <text x="664" y="299" fill="#86efac" font-size="9.2"
+      font-weight="700" letter-spacing="0.9">30D PULSE</text>
+
+    <rect x="474.0" y="336.0" width="4.8" height="4.0" rx="1.8" fill="#a3e635" fill-opacity="0.65" />
+    <rect x="481.2" y="337.5" width="4.8" height="2.5" rx="1.8" fill="#475569" fill-opacity="0.35" />
+    <rect x="488.5" y="337.5" width="4.8" height="2.5" rx="1.8" fill="#475569" fill-opacity="0.35" />
+    <rect x="495.8" y="337.5" width="4.8" height="2.5" rx="1.8" fill="#475569" fill-opacity="0.35" />
+    <rect x="503.0" y="336.0" width="4.8" height="4.0" rx="1.8" fill="#a3e635" fill-opacity="0.65" />
+    <rect x="510.2" y="336.0" width="4.8" height="4.0" rx="1.8" fill="#a3e635" fill-opacity="0.65" />
+    <rect x="517.5" y="333.9" width="4.8" height="6.1" rx="1.8" fill="#a3e635" fill-opacity="0.65" />
+    <rect x="524.8" y="329.1" width="4.8" height="10.9" rx="1.8" fill="#a3e635" fill-opacity="0.65" />
+    <rect x="532.0" y="323.6" width="4.8" height="16.4" rx="1.8" fill="#34d399" fill-opacity="0.92" />
+    <rect x="539.2" y="318.8" width="4.8" height="21.2" rx="1.8" fill="#34d399" fill-opacity="0.92" />
+    <rect x="546.5" y="316.1" width="4.8" height="23.9" rx="1.8" fill="#34d399" fill-opacity="0.92" />
+    <rect x="553.8" y="314.0" width="4.8" height="26.0" rx="1.8" fill="#34d399" fill-opacity="0.92" />
+    <rect x="561.0" y="316.8" width="4.8" height="23.2" rx="1.8" fill="#34d399" fill-opacity="0.92" />
+    <rect x="568.2" y="312.0" width="4.8" height="28.0" rx="1.8" fill="#34d399" fill-opacity="0.92" />
+    <rect x="575.5" y="313.4" width="4.8" height="26.6" rx="1.8" fill="#34d399" fill-opacity="0.92" />
+    <rect x="582.8" y="315.4" width="4.8" height="24.6" rx="1.8" fill="#34d399" fill-opacity="0.92" />
+    <rect x="590.0" y="320.9" width="4.8" height="19.1" rx="1.8" fill="#34d399" fill-opacity="0.92" />
+    <rect x="597.2" y="327.0" width="4.8" height="13.0" rx="1.8" fill="#a3e635" fill-opacity="0.65" />
+    <rect x="604.5" y="332.5" width="4.8" height="7.5" rx="1.8" fill="#a3e635" fill-opacity="0.65" />
+    <rect x="611.8" y="335.2" width="4.8" height="4.8" rx="1.8" fill="#a3e635" fill-opacity="0.65" />
+    <rect x="619.0" y="336.0" width="4.8" height="4.0" rx="1.8" fill="#a3e635" fill-opacity="0.65" />
+    <rect x="626.2" y="336.0" width="4.8" height="4.0" rx="1.8" fill="#a3e635" fill-opacity="0.65" />
+    <rect x="633.5" y="336.0" width="4.8" height="4.0" rx="1.8" fill="#a3e635" fill-opacity="0.65" />
+    <rect x="640.8" y="336.0" width="4.8" height="4.0" rx="1.8" fill="#a3e635" fill-opacity="0.65" />
+    <polygon points="664.0,340.0 664.0,330.6 669.5,328.7 675.0,326.9 680.6,332.4 686.1,325.0 691.6,323.1 697.1,328.7 702.6,326.9 708.1,321.3 713.7,325.0 719.2,323.1 724.7,319.4 730.2,326.9 735.7,328.7 741.2,323.1 746.8,321.3 752.3,317.6 757.8,325.0 763.3,323.1 768.8,319.4 774.3,315.7 779.9,321.3 785.4,323.1 790.9,317.6 796.4,313.9 801.9,319.4 807.4,321.3 813.0,315.7 818.5,312.0 824.0,317.6 824.0,340.0" fill="#34d399" fill-opacity="0.14" />
+    <polyline points="664.0,330.6 669.5,328.7 675.0,326.9 680.6,332.4 686.1,325.0 691.6,323.1 697.1,328.7 702.6,326.9 708.1,321.3 713.7,325.0 719.2,323.1 724.7,319.4 730.2,326.9 735.7,328.7 741.2,323.1 746.8,321.3 752.3,317.6 757.8,325.0 763.3,323.1 768.8,319.4 774.3,315.7 779.9,321.3 785.4,323.1 790.9,317.6 796.4,313.9 801.9,319.4 807.4,321.3 813.0,315.7 818.5,312.0 824.0,317.6" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="824.0" cy="317.6" r="2.8" fill="#34d399" class="halo-pulse" />
+
+    <line x1="474" y1="351" x2="824" y2="351" stroke="#ffffff" stroke-opacity="0.09" />
+
+    <!-- Unlocked Achievement Badges -->
+    <text x="474" y="365" fill="#86efac" font-size="9.2"
+      font-weight="700" letter-spacing="1.0">UNLOCKED ACHIEVEMENTS</text>
+    <rect x="474" y="372" width="172" height="19" rx="9.5" fill="#34d399" fill-opacity="0.10" stroke="#34d399" stroke-opacity="0.34" />
+    <text x="484" y="385" fill="#f0fdf4" font-size="10" font-weight="600">✦ Deep Roots (Tests)</text><rect x="652" y="372" width="172" height="19" rx="9.5" fill="#34d399" fill-opacity="0.10" stroke="#34d399" stroke-opacity="0.34" />
+    <text x="662" y="385" fill="#f0fdf4" font-size="10" font-weight="600">✦ Solar Weaver</text><rect x="474" y="395" width="172" height="19" rx="9.5" fill="#34d399" fill-opacity="0.10" stroke="#34d399" stroke-opacity="0.34" />
+    <text x="484" y="408" fill="#f0fdf4" font-size="10" font-weight="600">✦ Lorekeeper</text><rect x="652" y="395" width="172" height="19" rx="9.5" fill="#34d399" fill-opacity="0.10" stroke="#34d399" stroke-opacity="0.34" />
+    <text x="662" y="408" fill="#f0fdf4" font-size="10" font-weight="600">✦ Modular Guild</text>
+  </g>
+</svg>

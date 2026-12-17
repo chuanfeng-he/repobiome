@@ -1,0 +1,83 @@
+name: "RepoBiome Terrarium"
+description: "Grow a living, CSS-animated SVG terrarium and RPG Codebase Soul Card from your Git repository's real DNA."
+author: "Chuanfeng He"
+
+branding:
+  icon: "feather"
+  color: "blue"
+
+inputs:
+  path:
+    description: "Target repository directory to analyze."
+    required: false
+    default: "."
+  svg:
+    description: "Output file path for the 860x440 animated SVG terrarium."
+    required: false
+    default: "assets/biome.svg"
+  badge:
+    description: "Optional output file path for a compact SVG Soul Badge."
+    required: false
+    default: ""
+  json:
+    description: "Optional output file path for the JSON DNA + RPG report."
+    required: false
+    default: ""
+  theme:
+    description: "Visual theme palette: nebula, forest, cyber, or sakura."
+    required: false
+    default: "nebula"
+  name:
+    description: "Optional display name override for the Soul Card."
+    required: false
+    default: ""
+  seed:
+    description: "Optional deterministic seed override."
+    required: false
+    default: ""
+
+outputs:
+  svg-path:
+    description: "Path to the generated animated SVG terrarium."
+    value: ${{ inputs.svg }}
+
+runs:
+  using: "composite"
+  steps:
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+
+    - name: Install repobiome (zero external dependencies)
+      shell: bash
+      env:
+        ACTION_DIR: ${{ github.action_path }}
+      run: |
+        python -m pip install --no-deps "$ACTION_DIR"
+
+    - name: Grow repository biome SVG
+      shell: bash
+      env:
+        RB_PATH: ${{ inputs.path }}
+        RB_SVG: ${{ inputs.svg }}
+        RB_BADGE: ${{ inputs.badge }}
+        RB_JSON: ${{ inputs.json }}
+        RB_THEME: ${{ inputs.theme }}
+        RB_NAME: ${{ inputs.name }}
+        RB_SEED: ${{ inputs.seed }}
+      run: |
+        args=("$RB_PATH" "--svg" "$RB_SVG" "--theme" "$RB_THEME" "--quiet")
+        if [ -n "$RB_BADGE" ]; then
+          args+=("--badge" "$RB_BADGE")
+        fi
+        if [ -n "$RB_JSON" ]; then
+          args+=("--json" "$RB_JSON")
+        fi
+        if [ -n "$RB_NAME" ]; then
+          args+=("--name" "$RB_NAME")
+        fi
+        if [ -n "$RB_SEED" ]; then
+          args+=("--seed" "$RB_SEED")
+        fi
+        repobiome "${args[@]}"
