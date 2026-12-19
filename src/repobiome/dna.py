@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import hashlib
+import importlib
 import json
 import os
 import re
@@ -14,10 +15,12 @@ from datetime import date, timedelta
 from pathlib import Path
 from typing import Any, Literal
 
-if sys.version_info >= (3, 11):
-    import tomllib
-else:
-    import tomli as tomllib
+
+def _loads_toml(raw: str) -> dict[str, Any]:
+    module_name = "tomllib" if sys.version_info >= (3, 11) else "tomli"
+    toml_mod = importlib.import_module(module_name)
+    data = toml_mod.loads(raw)
+    return data if isinstance(data, dict) else {}
 
 SkyPhase = Literal[
     "midnight_nebula",
@@ -407,7 +410,7 @@ def _detect_dependencies(root: Path) -> tuple[int, bool]:
     pyproject_path = root / "pyproject.toml"
     if pyproject_path.is_file():
         try:
-            data = tomllib.loads(pyproject_path.read_text(encoding="utf-8"))
+            data = _loads_toml(pyproject_path.read_text(encoding="utf-8"))
             found = True
             project_section = data.get("project")
             if isinstance(project_section, dict):
@@ -448,7 +451,7 @@ def _detect_dependencies(root: Path) -> tuple[int, bool]:
     cargo_path = root / "Cargo.toml"
     if cargo_path.is_file():
         try:
-            cargo_data = tomllib.loads(cargo_path.read_text(encoding="utf-8"))
+            cargo_data = _loads_toml(cargo_path.read_text(encoding="utf-8"))
             found = True
             cargo_deps = cargo_data.get("dependencies")
             if isinstance(cargo_deps, dict):
